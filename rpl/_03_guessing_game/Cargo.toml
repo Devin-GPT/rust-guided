@@ -11,4 +11,4 @@ edition = "2018"
 # + let's include the rand crate as a dependency.
 #   this way, we can generate random numbers.
 [dependencies]
-rand = "0.7.3"
+rand = "0.9.3"
